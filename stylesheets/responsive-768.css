@@ -355,3 +355,7 @@
         animation-name: giraffe-track-mobile, giraffe-frame;
     }
 }
+
+@media (min-width: 431px) and (max-width: 768px) {
+    .low-text p:nth-child(7) { animation: none; }
+}

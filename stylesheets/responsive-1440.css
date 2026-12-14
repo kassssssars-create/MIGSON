@@ -153,3 +153,7 @@
   }
 
 }
+
+@media (min-width: 1025px) and (max-width: 1440px) {
+    .low-text p:nth-child(8) { animation: none; }
+}

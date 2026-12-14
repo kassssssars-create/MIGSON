@@ -118,3 +118,7 @@
   }
 
 }
+
+@media (min-width: 1441px) {
+    .low-text p:nth-child(9), .low-text p:nth-child(10) { animation: none; }
+}

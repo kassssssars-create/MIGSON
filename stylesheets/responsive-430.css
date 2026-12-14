@@ -231,3 +231,7 @@
   }
 
 }
+
+@media (max-width: 430px) {
+    .low-text p:nth-child(5) { animation: none; }
+}

@@ -83,3 +83,92 @@ transition: translate .65s ease, rotate .65s ease;
     from { left: 0; }
     to { left: 70%; }
 }
+
+.body-figure img {
+    transition: translate .45s ease-in-out;
+}
+.leg {
+    transform-origin: center;
+    transition: transform .45s ease-in-out;
+}
+.body-figure:hover img {
+    translate: 0 -13%;
+}
+.body-figure:hover .leg {
+    transform: translateY(-32.5%) rotate(90deg);
+}
+.low-text p {
+    animation: low-disappear 3s linear infinite;
+}
+.low-text p:nth-child(1) { animation-name: low-disappear-1; }
+@keyframes low-disappear-1 {
+    0%, 10% { opacity: 1; }
+    13%, 88% { opacity: 0; }
+    94%, 100% { opacity: 1; }
+}
+.low-text p:nth-child(2) { animation-name: low-disappear-2; }
+@keyframes low-disappear-2 {
+    0%, 14% { opacity: 1; }
+    17%, 88% { opacity: 0; }
+    94%, 100% { opacity: 1; }
+}
+.low-text p:nth-child(3) { animation-name: low-disappear-3; }
+@keyframes low-disappear-3 {
+    0%, 18% { opacity: 1; }
+    21%, 88% { opacity: 0; }
+    94%, 100% { opacity: 1; }
+}
+.low-text p:nth-child(4) { animation-name: low-disappear-4; }
+@keyframes low-disappear-4 {
+    0%, 22% { opacity: 1; }
+    25%, 88% { opacity: 0; }
+    94%, 100% { opacity: 1; }
+}
+.low-text p:nth-child(5) { animation-name: low-disappear-5; }
+@keyframes low-disappear-5 {
+    0%, 26% { opacity: 1; }
+    29%, 88% { opacity: 0; }
+    94%, 100% { opacity: 1; }
+}
+.low-text p:nth-child(6) { animation-name: low-disappear-6; }
+@keyframes low-disappear-6 {
+    0%, 30% { opacity: 1; }
+    33%, 88% { opacity: 0; }
+    94%, 100% { opacity: 1; }
+}
+.low-text p:nth-child(7) { animation-name: low-disappear-7; }
+@keyframes low-disappear-7 {
+    0%, 34% { opacity: 1; }
+    37%, 88% { opacity: 0; }
+    94%, 100% { opacity: 1; }
+}
+.low-text p:nth-child(8) { animation-name: low-disappear-8; }
+@keyframes low-disappear-8 {
+    0%, 38% { opacity: 1; }
+    41%, 88% { opacity: 0; }
+    94%, 100% { opacity: 1; }
+}
+.low-text p:nth-child(9) { animation-name: low-disappear-9; }
+@keyframes low-disappear-9 {
+    0%, 42% { opacity: 1; }
+    45%, 88% { opacity: 0; }
+    94%, 100% { opacity: 1; }
+}
+@keyframes low-disappear { from, to { opacity: 1; } }
+
+.ornament-item::before {
+    box-shadow: -9.2vw 0 #FFF564, -13.8vw 0 #FFF564, 4.6vw 0 #FFF564;
+    animation: ornament-upper 1.4s ease-in-out infinite alternate;
+}
+.ornament-item::after {
+    box-shadow: -4.6vw 0 #FFF564, 4.6vw 0 #FFF564, 9.2vw 0 #FFF564, 13.8vw 0 #FFF564;
+    animation: ornament-lower 1.4s ease-in-out infinite alternate;
+}
+@keyframes ornament-upper {
+    from { translate: 0 0; }
+    to { translate: 4.6vw 0; }
+}
+@keyframes ornament-lower {
+    from { translate: 0 0; }
+    to { translate: -4.6vw 0; }
+}
