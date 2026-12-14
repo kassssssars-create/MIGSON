@@ -112,6 +112,7 @@
     grid-column: 1;
     grid-row: 1;
     gap: .7vw;
+    word-spacing: 1.2vw;
   }
 
   .hero-height::after {
@@ -358,4 +359,9 @@
 
 @media (min-width: 431px) and (max-width: 768px) {
     .low-text p:nth-child(7) { animation: none; }
+}
+@media screen and (min-width: 431px) and (max-width: 525px) {
+.hero-panel {
+margin-top: 7vw;
+}
 }
