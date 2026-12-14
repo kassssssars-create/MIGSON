@@ -1,0 +1,85 @@
+.cloud {
+animation: cloud-move 0.4s ease-in-out infinite alternate;
+}
+.cloud-two { animation-delay: -0.4s; }
+.cloud-three { animation-delay: -0.8s; }
+@keyframes cloud-move {
+from { translate: 0 0; }
+to { translate: 2vw 0; }
+}
+.round-slogan svg {
+transform-origin: center;
+animation: slogan-rotate 18s linear infinite;
+}
+@keyframes slogan-rotate {
+from { rotate: 0deg; }
+to { rotate: 360deg; }
+}
+.hero-pattern span {
+animation: spot-move 0.9s ease-in-out infinite alternate;
+}
+.hero-pattern span:last-child { animation-direction: alternate-reverse; }
+@keyframes spot-move {
+from { translate: 0 0; }
+to { translate: 0 7vw; }
+}
+.stretch-section p {
+animation: stretch-text 1s ease-in-out infinite alternate;
+transform-origin: center;
+}
+@keyframes stretch-text {
+from { letter-spacing: 1.7vw; }
+to { letter-spacing: 4.1vw; }
+}
+@media screen and (max-width: 768px) {
+.stretch-section p { animation-name: stretch-text-mobile; }
+}
+@keyframes stretch-text-mobile {
+from { letter-spacing: 1.7vw; }
+to { letter-spacing: 5.5vw; }
+}
+.experience-center { overflow: hidden; }
+.experience-center .letter-row:not(.row-four) .letter {
+transition: translate .65s ease, rotate .65s ease;
+}
+.experience-center:hover .row-one .letter:nth-child(1) { translate: -3vw -3vw; rotate: -12deg; }
+.experience-center:hover .row-one .letter:nth-child(2) { translate: 1vw 2vw; rotate: 16deg; }
+.experience-center:hover .row-one .letter:nth-child(3) { translate: 2vw -3vw; rotate: -15deg; }
+.experience-center:hover .row-one .letter:nth-child(4) { translate: 3vw 1vw; rotate: 12deg; }
+.experience-center:hover .row-two .letter:nth-child(1) { translate: -1vw 2vw; rotate: 14deg; }
+.experience-center:hover .row-two .letter:nth-child(2) { translate: -2vw -1vw; rotate: -18deg; }
+.experience-center:hover .row-two .letter:nth-child(3) { translate: 1vw 3vw; rotate: 20deg; }
+.experience-center:hover .row-two .letter:nth-child(4) { translate: 2vw -2vw; rotate: -12deg; }
+.experience-center:hover .row-two .letter:nth-child(5) { translate: 1vw 2vw; rotate: 15deg; }
+.experience-center:hover .row-three .letter:nth-child(1) { translate: -3vw 1vw; rotate: -15deg; }
+.experience-center:hover .row-three .letter:nth-child(2) { translate: 2vw -1vw; rotate: 18deg; }
+.experience-center:hover .row-three .letter:nth-child(3) { translate: 2vw 1vw; rotate: -10deg; }
+
+.ticker p::before,
+.ticker p::after {
+    animation: capsule-marquee 18s linear infinite;
+}
+@keyframes capsule-marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-100%); }
+}
+
+.giraffes-section:hover img {
+    animation: giraffe-track 4s linear infinite, giraffe-frame .8s steps(1, end) infinite;
+}
+.giraffes-section:hover img:nth-child(1) { animation-delay: 0s, 0s; }
+.giraffes-section:hover img:nth-child(2) { animation-delay: 0s, -.6s; }
+.giraffes-section:hover img:nth-child(3) { animation-delay: 0s, -.4s; }
+.giraffes-section:hover img:nth-child(4) { animation-delay: 0s, -.2s; }
+@keyframes giraffe-track {
+    from { left: 0; }
+    to { left: 82%; }
+}
+@keyframes giraffe-frame {
+    0% { opacity: 1; }
+    25%, 100% { opacity: 0; }
+}
+@keyframes giraffe-track-mobile {
+    from { left: 0; }
+    to { left: 70%; }
+}
