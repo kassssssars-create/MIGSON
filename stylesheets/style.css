@@ -1,4 +1,11 @@
 @import 'reset.css';
 @import 'fonts.css';
 @import 'layout.css';
-@import 'responsive.css';
+@import 'responsive-1680.css';
+@import 'responsive-1440.css';
+@import 'responsive-1280.css';
+@import 'responsive-1024.css';
+@import 'responsive-768.css';
+@import 'responsive-430.css';
+@import 'responsive-320.css';
+@import 'animation.css'
