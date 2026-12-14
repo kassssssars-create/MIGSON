@@ -1,0 +1,224 @@
+@media screen and (max-width: 320px) {
+  .cloud {
+    width: 8.4%;
+  }
+
+  .cloud-one {
+    top: 3.1vw;
+    left: 37.8%;
+  }
+
+  .cloud-two {
+    top: 1.3vw;
+    right: 1.6%;
+  }
+
+  .cloud-three {
+    top: 14vw;
+    left: 25%;
+  }
+
+  .logo {
+    top: 3.4vw;
+    width: 25%;
+    right: 8.6%;
+  }
+
+  .intro-caption {
+    top: 12vw;
+    left: 48%;
+    width: 15%;
+    font-size: 1.75vw;
+  }
+
+  .round-slogan {
+    top: 9vw;
+    left: -31vw;
+    width: 59vw;
+    height: 59vw;
+  }
+
+  .capsule {
+    top: 20vw;
+    left: 55%;
+    width: 45%;
+    height: 31.9vw;
+    z-index: 8;
+  }
+
+  .capsule-left {
+    transform: rotate(90deg);
+    top: 40%;
+    left: 46%;
+    width: 13%;
+    height: 75%;
+  }
+
+  .mask {
+    transform: rotate(-90deg);
+    top: -33%;
+    right: 24%;
+    width: 49%;
+    height: 125%;
+  }
+
+  .hero-panel {
+    grid-template-columns: 62.5% 37.5%;
+    height: 40vw;
+    margin-top: 19vw;
+    background: #FFF564;
+    grid-template-rows: minmax(0, 1fr);
+    margin-bottom: 6vw;
+  }
+
+  .hero-pattern span {
+    width: 100%;
+  }
+
+  .hero-pattern span:first-child {
+    top: 0;
+    left: -35%;
+    width: 90%;
+    transform: translateY(-10px);
+  }
+
+  .hero-pattern span:last-child {
+    right: -18%;
+    bottom: -37%;
+    width: 90%;
+    z-index: auto;
+  }
+
+  .hero-copy {
+    padding-left: 58%;
+    background: #773B38;
+  }
+
+  .hero-height {
+    width: 62.5%;
+    z-index: 2;
+    right: auto;
+    min-width: 0;
+    justify-content: flex-start;
+    grid-column: 1;
+    left: 0;
+    font-size: 3.45vw;
+    grid-row: 1;
+    gap: .7vw;
+  }
+
+  .hero-copy h1 {
+    font-size: 6.5vw;
+  }
+
+  .comfort {
+    grid-template-columns: 62.5% 37.5%;
+    height: 36vw;
+  }
+
+  .body-figure {
+    left: 27%;
+    width: 36%;
+    top: auto;
+    bottom: 8%;
+  }
+
+  .comfort-options {
+    width: 42%;
+  }
+
+  .experience {
+    grid-template-columns: 40% 20% 40%;
+    grid-template-rows: 57vw auto;
+  }
+
+  .experience-description p {
+    font-size: 2.5vw;
+    line-height: 1;
+  }
+
+  .low-text p {
+    font-size: 6vw;
+    width: auto;
+    overflow: visible;
+    text-align: center;
+  }
+
+  .experience-center {
+    padding: 3vw 8vw 5vw;
+  }
+
+  .experience-center .letter {
+    width: 11vw;
+    height: 11vw;
+    font-size: 8vw;
+  }
+
+  .giraffes-section {
+    height: 100vw;
+    padding: 7vw 10vw;
+  }
+
+  .giraffes-section img {
+    height: 39vw;
+  }
+
+  .figure-legs {
+    width: 87.4%;
+    margin-top: -8%;
+    justify-content: space-between;
+    gap: 0;
+  }
+
+  .leg {
+    flex-shrink: 0;
+  }
+
+  .experience-description span, .experience-description p {
+    margin: 0;
+  }
+
+  .hero-pattern {
+    overflow: hidden;
+    clip-path: none;
+    z-index: 1;
+    margin-top: 0;
+    grid-column: 2;
+    grid-row: 1;
+    height: calc(100% + 6vw);
+  }
+
+  .ticker p {
+    font-size: 5vw;
+  }
+
+  .experience-center .row-four .letter {
+    width: 11vw;
+    height: 11vw;
+    font-size: 8vw;
+  }
+
+  .experience-center .row-four {
+    justify-content: center;
+    gap: 5vw;
+  }
+
+  .experience-description span {
+    font-size: 2.3vw;
+    line-height: 1;
+  }
+
+  .low-text p:nth-child(9) {
+    display: none;
+  }
+
+  .height-description {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .intro-caption span {
+    margin-bottom: .5vw;
+  }
+
+}

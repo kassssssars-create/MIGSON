@@ -1,0 +1,120 @@
+.intro-caption {
+  top: 7vw;
+}
+.body-figure {
+  transform: none;
+  height: auto;
+  width: 38%;
+  top: 9%;
+}
+
+.body-figure img {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+}
+
+.figure-legs {
+  position: relative;
+  z-index: 0;
+  width: 87.4%;
+  gap: 26%;
+  margin-top: -16%;
+}
+
+.leg {
+  width: 37%;
+  height: auto;
+  aspect-ratio: 1.65;
+  border-radius: 5vw;
+}
+
+.comfort-arrows {
+  width: 8.3vw;
+}
+
+.arrow-circle {
+  width: 100%;
+  flex: 1;
+}
+
+.comfort-options {
+  right: 0;
+  width: 45%;
+}
+
+.comfort-options p {
+  font-size: 1.8vw;
+  padding: .8vw 1vw;
+}
+
+.stretch-section p {
+  transform: none;
+  margin-right: 23%;
+}
+
+.low-text {
+  left: 0;
+  align-items: center;
+  gap: .55vw;
+}
+
+.low-text p {
+  font-size: 4.2vw;
+}
+
+.footer-left img {
+  margin-bottom: 0;
+}
+
+.footer-author {
+  padding-top: 0;
+  align-self: center;
+}
+
+@media screen and (max-width: 1680px) {
+  .comfort {
+    grid-template-columns: 63.5% 23.5% 13%;
+  }
+
+  .experience {
+    grid-template-columns: 23.5% 53.5% 23%;
+  }
+
+}
+
+@media screen and (min-width: 1441px) {
+  .low-text p::after {
+    content: " НИЗКО";
+  }
+
+  .low-text p {
+    font-size: 3.8vw;
+  }
+
+  .body-figure {
+    top: auto;
+    bottom: 8%;
+  }
+
+  .figure-legs {
+    margin-top: -8%;
+    gap: 0;
+    justify-content: space-between;
+    width: 87.4%;
+  }
+
+  .leg {
+    flex-shrink: 0;
+  }
+
+  .low-text p:nth-child(9) {
+    display: block;
+  }
+
+  .low-text {
+    gap: .25vw;
+  }
+
+}

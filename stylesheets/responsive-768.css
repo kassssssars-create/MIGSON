@@ -1,0 +1,357 @@
+@media screen and (max-width: 768px) {
+  .cloud {
+    width: 8.7%;
+  }
+
+  .cloud-one {
+    top: 6.1vw;
+    left: 25.3%;
+  }
+
+  .cloud-two {
+    top: 2.2vw;
+    right: 2.2%;
+  }
+
+  .cloud-three {
+    top: 20.8vw;
+    left: 3.5%;
+  }
+
+  .logo {
+    top: 4.2vw;
+    width: 15.5%;
+    right: 13%;
+  }
+
+  .intro-caption {
+    top: 8vw;
+    left: 46%;
+    width: 15%;
+    font-size: 1.65vw;
+  }
+
+  .round-slogan {
+    top: 9vw;
+    left: -13vw;
+    width: 36vw;
+    height: 36vw;
+  }
+
+  .capsule {
+    top: 15.5vw;
+    left: 42.4%;
+    width: 57.6%;
+    height: 20.8vw;
+    z-index: 8;
+  }
+
+  .capsule-left {
+    top: 6%;
+    left: -3%;
+    width: 15%;
+    height: 88%;
+  }
+
+  .mask {
+    top: -16%;
+    right: 3.5%;
+    width: 22%;
+    height: 136%;
+  }
+
+  .hero-panel {
+    grid-template-columns: 74% 26%;
+    height: 34vw;
+    margin-top: 8vw;
+    margin-bottom: 6vw;
+    background: #FFF564;
+    grid-template-rows: minmax(0, 1fr);
+  }
+
+  .hero-pattern span {
+    width: 86%;
+  }
+
+  .hero-pattern span:first-child {
+    top: 0;
+    left: -20%;
+  }
+
+  .hero-pattern span:last-child {
+    right: -18%;
+    bottom: -27%;
+    z-index: auto;
+  }
+
+  .hero-copy {
+    padding-left: 58%;
+    background: #773B38;
+  }
+
+  .intro-top {
+    min-height: 0;
+  }
+
+  .hero-height {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 74%;
+    height: 6vw;
+    writing-mode: horizontal-tb;
+    background: #FCBFFC;
+    color: #FE7600;
+    font-size: 4.15vw;
+    white-space: nowrap;
+    overflow: hidden;
+    z-index: 2;
+    right: auto;
+    min-width: 0;
+    justify-content: flex-start;
+    grid-column: 1;
+    grid-row: 1;
+    gap: .7vw;
+  }
+
+  .hero-height::after {
+    content: "ВЫСОКО ВЫСОКО ВЫСОКО ВЫСОКО ВЫСОКО ВЫСОКО";
+    white-space: pre;
+  }
+
+  .hero-pattern {
+    overflow: hidden;
+    clip-path: none;
+    z-index: 1;
+    margin-top: 0;
+    grid-column: 2;
+    grid-row: 1;
+    height: calc(100% + 6vw);
+  }
+
+  .comfort {
+    grid-template-columns: 74% 26%;
+    height: 35vw;
+    margin-bottom: 7vw;
+  }
+
+  .comfort-left {
+    border-right-width: 8vw;
+  }
+
+  .comfort-arrows {
+    width: 8vw;
+  }
+
+  .body-figure {
+    width: 36%;
+    left: 12%;
+    top: auto;
+    bottom: 8%;
+  }
+
+  .vertical-word {
+    position: absolute;
+    top: 100%;
+    width: 100%;
+    height: 7vw;
+    writing-mode: horizontal-tb;
+    background: #FE7600;
+    font-size: 5vw;
+    white-space: nowrap;
+    overflow: hidden;
+    left: 0;
+  }
+
+  .vertical-word::after {
+    content: " ШИРОКО ШИРОКО ШИРОКО ШИРОКО ШИРОКО";
+    white-space: pre;
+  }
+
+  .stretch-section {
+    height: 12vw;
+    border-radius: 0;
+  }
+
+  .stretch-section p {
+    margin-right: 0;
+  }
+
+  .stretch-shape {
+    display: none;
+  }
+
+  .experience {
+    grid-template-columns: 32% 36% 32%;
+    grid-template-rows: 67vw auto;
+    height: auto;
+  }
+
+  .experience-left {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .experience-right {
+    grid-column: 3;
+    grid-row: 1;
+    border-radius: 0 0 2vw 2vw;
+  }
+
+  .experience-center {
+    grid-column: 1 / 4;
+    grid-row: 2;
+    padding: 4vw 7vw;
+  }
+
+  .chair {
+    width: 100%;
+    left: 0;
+    height: 24%;
+  }
+
+  .experience-description {
+    top: 24%;
+    bottom: 34%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+  }
+
+  .experience-description p {
+    font-size: 2.45vw;
+    line-height: 1;
+  }
+
+  .brown-block {
+    height: 31%;
+  }
+
+  .low-text p {
+    font-size: 5.6vw;
+    width: auto;
+    overflow: visible;
+    text-align: center;
+  }
+
+  .low-text p:nth-child(n/**/+7) {
+    display: none;
+  }
+
+  .experience-right img {
+    height: 26%;
+  }
+
+  .letter-row {
+    gap: 5vw;
+    margin-bottom: 3vw;
+  }
+
+  .letter {
+    flex-shrink: 0;
+    font-size: 10vw;
+  }
+
+  .experience-center .letter {
+    width: 14vw;
+    height: 14vw;
+  }
+
+  .row-three {
+    justify-content: center;
+    padding-left: 0;
+  }
+
+  .row-three .letter:nth-child(3) {
+    margin-left: 9vw;
+  }
+
+  .row-four {
+    margin-top: 2vw;
+    gap: 2vw;
+  }
+
+  .giraffes-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 82vw;
+    padding: 5vw 12vw;
+    gap: 4vw;
+  }
+
+  .giraffes-section img {
+    width: 100%;
+    height: 33vw;
+  }
+
+  .figure-legs {
+    width: 87.4%;
+    margin-top: -8%;
+    justify-content: space-between;
+    gap: 0;
+  }
+
+  .leg {
+    flex-shrink: 0;
+  }
+
+  .experience-description span, .experience-description p {
+    margin: 0;
+  }
+
+  .ticker p {
+    font-size: 5vw;
+  }
+
+  .experience-center .row-four .letter {
+    width: 11vw;
+    height: 11vw;
+    font-size: 8vw;
+  }
+
+  .experience-center .row-four {
+    justify-content: center;
+    gap: 5vw;
+  }
+
+  .low-text p:nth-child(9) {
+    display: none;
+  }
+
+  .height-description {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .low-text p:nth-child(7) {
+    display: block;
+  }
+
+  .intro-caption span {
+    margin-bottom: .5vw;
+  }
+
+}
+
+@media screen and (max-width: 525px) {
+  .hero-panel {
+    margin-top: 4vw;
+  }
+
+}
+
+@media screen and (max-width: 455px) {
+  .hero-panel {
+    margin-top: 2vw;
+  }
+
+}
+@media screen and (max-width: 768px) {
+    .ticker p::before, .ticker p::after { font-size: 5vw; }
+}
+@media screen and (max-width: 768px) {
+    .giraffes-section:hover img {
+        width: 30%;
+        animation-name: giraffe-track-mobile, giraffe-frame;
+    }
+}
